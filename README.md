@@ -51,7 +51,6 @@ experience:
   └─ AI/ML Research Intern        ──► SVNIT, Surat      (May – Jul 2026 · Image Forensics)
 
 now:
-  ├─ Manuscript on Mamba-based video deepfake detection (SVNIT work)
   ├─ AI-Gate: commit gate for AI-generated code, published on PyPI
   └─ ATLAS: Go engineering-intelligence platform (co-founded, in development)
 ```
