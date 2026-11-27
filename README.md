@@ -52,7 +52,7 @@ experience:
 
 now:
   ├─ AI-Gate: commit gate for AI-generated code, published on PyPI
-  └─ ATLAS: Go engineering-intelligence platform (co-founded, in development)
+  └─ ATLAS: Go engineering-intelligence platform (founded, in development)
 ```
 
 ### Research & Engineering Map
